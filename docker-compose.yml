@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: blis-flights-db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: blis_flights
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - blis-network
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: blis-flights-api
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_USERNAME: postgres
+      DB_PASSWORD: postgres
+      DB_NAME: blis_flights
+      JWT_SECRET: your-super-secret-jwt-key-change-in-production
+      JWT_EXPIRES_IN: 1d
+      RATE_LIMIT_TTL: 60
+      RATE_LIMIT_MAX: 100
+      PRICE_EXPIRATION_MINUTES: 15
+    depends_on:
+      - postgres
+    networks:
+      - blis-network
+
+volumes:
+  postgres_data:
+
+networks:
+  blis-network:
+    driver: bridge

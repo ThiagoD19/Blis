@@ -1,0 +1,159 @@
+{
+  "ContextoPesquisa": {
+    "OrigemIda": "SDU",
+    "DestinoIda": "CGH",
+    "DataIda": "18/07/2025",
+    "DataVolta": null,
+    "Passageiros": {
+      "Adultos": 1,
+      "Criancas": 0,
+      "Bebes": 0
+    }
+  },
+  "VoosIda": [
+    {
+      "Viagens": [
+        {
+          "ViagensId": 0,
+          "empresaAerea": "LA",
+          "horaSaida": "07:45",
+          "horaChegada": "08:50",
+          "duracaoTotalFiltro": "105",
+          "totalTipado": 270.85,
+          "tarifaTipado": 194.79,
+          "moedaTipado": "BRL"
+        }
+      ]
+    },
+    {
+      "Viagens": [
+        {
+          "ViagensId": 1,
+          "empresaAerea": "G3",
+          "horaSaida": "10:30",
+          "horaChegada": "11:35",
+          "duracaoTotalFiltro": "65",
+          "totalTipado": 350.50,
+          "tarifaTipado": 280.40,
+          "moedaTipado": "BRL"
+        }
+      ]
+    },
+    {
+      "Viagens": [
+        {
+          "ViagensId": 2,
+          "empresaAerea": "AD",
+          "horaSaida": "14:15",
+          "horaChegada": "15:25",
+          "duracaoTotalFiltro": "70",
+          "totalTipado": 220.00,
+          "tarifaTipado": 165.50,
+          "moedaTipado": "BRL"
+        }
+      ]
+    }
+  ],
+  "TrechosViagem": [
+    {
+      "ViagensId": 0,
+      "aeroportoOrigem": "SDU",
+      "aeroportoDestino": "CGH",
+      "companhiaAerea": "LA",
+      "voo": "3460",
+      "dataPartida": "18/07/2025 07:45",
+      "dataChegada": "18/07/2025 08:50",
+      "paradas": "0",
+      "listaDeClasses": [
+        {
+          "Familia": "Light",
+          "Preco": {
+            "Total": 194.79,
+            "Moeda": "BRL"
+          },
+          "BagagemInclusa": false
+        },
+        {
+          "Familia": "Plus",
+          "Preco": {
+            "Total": 270.85,
+            "Moeda": "BRL"
+          },
+          "BagagemInclusa": true,
+          "BagagemQuantidade": 1,
+          "BagagemPeso": 23
+        },
+        {
+          "Familia": "Top",
+          "Preco": {
+            "Total": 450.00,
+            "Moeda": "BRL"
+          },
+          "BagagemInclusa": true,
+          "BagagemQuantidade": 2,
+          "BagagemPeso": 32
+        }
+      ]
+    },
+    {
+      "ViagensId": 1,
+      "aeroportoOrigem": "SDU",
+      "aeroportoDestino": "CGH",
+      "companhiaAerea": "G3",
+      "voo": "1234",
+      "dataPartida": "18/07/2025 10:30",
+      "dataChegada": "18/07/2025 11:35",
+      "paradas": "0",
+      "listaDeClasses": [
+        {
+          "Familia": "Basic",
+          "Preco": {
+            "Total": 280.40,
+            "Moeda": "BRL"
+          },
+          "BagagemInclusa": false
+        },
+        {
+          "Familia": "Standard",
+          "Preco": {
+            "Total": 350.50,
+            "Moeda": "BRL"
+          },
+          "BagagemInclusa": true,
+          "BagagemQuantidade": 1,
+          "BagagemPeso": 23
+        }
+      ]
+    },
+    {
+      "ViagensId": 2,
+      "aeroportoOrigem": "SDU",
+      "aeroportoDestino": "CGH",
+      "companhiaAerea": "AD",
+      "voo": "4567",
+      "dataPartida": "18/07/2025 14:15",
+      "dataChegada": "18/07/2025 15:25",
+      "paradas": "0",
+      "listaDeClasses": [
+        {
+          "Familia": "Economy",
+          "Preco": {
+            "Total": 165.50,
+            "Moeda": "BRL"
+          },
+          "BagagemInclusa": false
+        },
+        {
+          "Familia": "Premium",
+          "Preco": {
+            "Total": 220.00,
+            "Moeda": "BRL"
+          },
+          "BagagemInclusa": true,
+          "BagagemQuantidade": 1,
+          "BagagemPeso": 20
+        }
+      ]
+    }
+  ]
+}

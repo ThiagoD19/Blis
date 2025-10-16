@@ -1,0 +1,171 @@
+{
+  "ContextoPesquisa": {
+    "Origem": "SAO",
+    "Destino": "RIO",
+    "DataIda": "Date(1721275200000-0300)",
+    "DataVolta": null,
+    "Passageiros": {
+      "Adultos": 1,
+      "Criancas": 0,
+      "Bebes": 0
+    }
+  },
+  "ViagensTrecho1": [
+    {
+      "Id": 983089,
+      "Origem": {
+        "Codigolata": "GRU",
+        "Nome": "Aeroporto Internacional de Guarulhos"
+      },
+      "Destino": {
+        "Codigolata": "GIG",
+        "Nome": "Aeroporto Internacional do Galeão"
+      },
+      "DuracaoMinutos": 60,
+      "Preco": {
+        "Moeda": "BRL",
+        "Total": 417.16
+      },
+      "Voos": [
+        {
+          "Companhia": {
+            "Codigolata": "LA",
+            "Nome": "LATAM Airlines"
+          },
+          "Numero": "1690",
+          "DataSaida": "Date(1721282400000-0300)",
+          "DataChegada": "Date(1721286000000-0300)",
+          "ListaDeClasses": [
+            {
+              "Familia": "Light",
+              "Classe": "B",
+              "Preco": {
+                "Total": 417.16,
+                "Moeda": "BRL"
+              },
+              "BagagemInclusa": false
+            },
+            {
+              "Familia": "Plus",
+              "Classe": "Y",
+              "Preco": {
+                "Total": 567.89,
+                "Moeda": "BRL"
+              },
+              "BagagemInclusa": true
+            },
+            {
+              "Familia": "Top",
+              "Classe": "J",
+              "Preco": {
+                "Total": 890.00,
+                "Moeda": "BRL"
+              },
+              "BagagemInclusa": true
+            }
+          ],
+          "BagagemQuantidade": 1,
+          "BagagemPeso": 23
+        }
+      ]
+    },
+    {
+      "Id": 983090,
+      "Origem": {
+        "Codigolata": "GRU",
+        "Nome": "Aeroporto Internacional de Guarulhos"
+      },
+      "Destino": {
+        "Codigolata": "SDU",
+        "Nome": "Aeroporto Santos Dumont"
+      },
+      "DuracaoMinutos": 55,
+      "Preco": {
+        "Moeda": "BRL",
+        "Total": 385.50
+      },
+      "Voos": [
+        {
+          "Companhia": {
+            "Codigolata": "G3",
+            "Nome": "Gol Linhas Aéreas"
+          },
+          "Numero": "1789",
+          "DataSaida": "Date(1721293200000-0300)",
+          "DataChegada": "Date(1721296500000-0300)",
+          "ListaDeClasses": [
+            {
+              "Familia": "Basic",
+              "Classe": "Q",
+              "Preco": {
+                "Total": 385.50,
+                "Moeda": "BRL"
+              },
+              "BagagemInclusa": false
+            },
+            {
+              "Familia": "Standard",
+              "Classe": "Y",
+              "Preco": {
+                "Total": 520.00,
+                "Moeda": "BRL"
+              },
+              "BagagemInclusa": true
+            }
+          ],
+          "BagagemQuantidade": 1,
+          "BagagemPeso": 23
+        }
+      ]
+    },
+    {
+      "Id": 983091,
+      "Origem": {
+        "Codigolata": "CGH",
+        "Nome": "Aeroporto de Congonhas"
+      },
+      "Destino": {
+        "Codigolata": "GIG",
+        "Nome": "Aeroporto Internacional do Galeão"
+      },
+      "DuracaoMinutos": 65,
+      "Preco": {
+        "Moeda": "BRL",
+        "Total": 295.00
+      },
+      "Voos": [
+        {
+          "Companhia": {
+            "Codigolata": "AD",
+            "Nome": "Azul Linhas Aéreas"
+          },
+          "Numero": "2456",
+          "DataSaida": "Date(1721304000000-0300)",
+          "DataChegada": "Date(1721307900000-0300)",
+          "ListaDeClasses": [
+            {
+              "Familia": "Economy",
+              "Classe": "L",
+              "Preco": {
+                "Total": 295.00,
+                "Moeda": "BRL"
+              },
+              "BagagemInclusa": false
+            },
+            {
+              "Familia": "Premium",
+              "Classe": "Y",
+              "Preco": {
+                "Total": 410.00,
+                "Moeda": "BRL"
+              },
+              "BagagemInclusa": true
+            }
+          ],
+          "BagagemQuantidade": 1,
+          "BagagemPeso": 20
+        }
+      ]
+    }
+  ]
+}
